@@ -1,0 +1,18 @@
+- case_name: 获取用户信息成功
+  method: GET
+  url: /api/user/info
+  auth: true
+  expected:
+    status_code: 200
+    code: 0
+    username: test_user
+
+- case_name: 未授权访问用户信息
+  method: GET
+  url: /api/user/info
+  auth: false
+  expected:
+    status_code: 401
+    code: 401
+    message: unauthorized
+

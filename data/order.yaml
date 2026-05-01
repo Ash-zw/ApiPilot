@@ -1,0 +1,24 @@
+- case_name: 创建订单成功
+  method: POST
+  url: /api/order/create
+  auth: true
+  json:
+    sku_id: "SKU-10001"
+    quantity: 2
+  expected:
+    status_code: 200
+    code: 0
+    sku_id: "SKU-10001"
+
+- case_name: 创建订单数量非法
+  method: POST
+  url: /api/order/create
+  auth: true
+  json:
+    sku_id: "SKU-10001"
+    quantity: 0
+  expected:
+    status_code: 200
+    code: 2001
+    message: quantity must be greater than 0
+

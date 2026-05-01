@@ -1,0 +1,26 @@
+env: test
+
+dev:
+  base_url: "http://127.0.0.1:18080"
+  username: "dev_user"
+  password: "123456"
+  timeout: 5
+
+test:
+  base_url: "http://127.0.0.1:18080"
+  username: "test_user"
+  password: "123456"
+  timeout: 5
+
+pre:
+  base_url: "http://127.0.0.1:18080"
+  username: "pre_user"
+  password: "123456"
+  timeout: 5
+
+prod:
+  base_url: "http://127.0.0.1:18080"
+  username: "prod_user"
+  password: "123456"
+  timeout: 5
+
